@@ -26,6 +26,8 @@ simple constraints, and organizing outputs.
 Use it only for videos you have the right to download and store, and follow
 YouTube's terms and the source video's license.
 
+<img src="docs/demo.gif" alt="Terminal recording: yt-demand-dl lists the bundled AP-10K animal categories and prints a download plan with --plan-only" width="100%">
+
 ## Install
 
 ```bash

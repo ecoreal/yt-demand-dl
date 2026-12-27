@@ -6,6 +6,7 @@ adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## Unreleased
 
+- **README demo.** A recorded terminal session (`docs/demo.gif`) captured against a synthetic fixture.
 ### Added
 
 - `README.zh.md`, a full Chinese translation cross-linked with the English
